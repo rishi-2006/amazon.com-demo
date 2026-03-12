@@ -1,0 +1,382 @@
+*{
+    box-sizing:border-box;
+    font-family: Arial;
+    margin:0;
+    padding:0; 
+    font-size:medium;
+    font-weight: 500; 
+}
+a{
+  
+    text-decoration-line: none;
+    align-items: space-between;
+    align-content: center;
+    
+    
+}
+
+/* navbar */
+.navbar{
+    background-color: #232f3e;
+    color:white;
+    padding:0px;
+    border:1px solid black;
+    font-size:larger;
+    height: 70px;
+    width:100%;
+    text-decoration-color: none; 
+    text-decoration-line: none;
+    display:flex;
+    align-items: center;
+    margin-right:200px ;
+    justify-content: space-between;
+}
+ 
+/* logo — switched to an <img> */
+.nav-logo{
+    padding: 1px 8px 0 6px;
+    margin:1px;
+    font-size:40px;
+    
+    color:whitesmoke;
+}
+.logo {
+    height: 60px;
+    width: 100px;
+    margin-top: 5px;
+}
+.border{
+    border:2px solid transparent
+}
+.border:hover{
+    border:2px solid whitesmoke;
+    position:contain;
+}
+ 
+/** for box2**/
+.address-first{
+    color:#cccccc;
+    font-size:0.85rem;
+    margin-left:15px;
+    margin-top:10px;
+
+}
+.add-icon{
+    display:flex;
+    align-items: bottom;
+    color:white;
+    margin-top:3px;
+}
+/* fixed class name to match HTML */
+.address-sec{
+    font-size:1.8rem;
+    font-weight:700;
+    color:white;
+    margin-left:10px;
+    margin-top:0px;
+}
+
+/* search layout improvements */
+.nav-search{
+    display:flex;
+    height:40px;
+    width:620px;
+        font-family: inherit;
+    align-items: center;
+    position :static;
+   
+}
+.search-box{
+    height:40px;
+    width:65px;
+    font-size: larger;
+    font-weight: 700;
+    border-radius:5px 0px 0px 5px;
+    border-radius:left(5px);
+    padding-left:1px;
+    margin-left: 1px;
+    text-align: center;
+    border:none;
+    background-color: rgb(202, 220, 220);
+}
+.search-icon{
+    height:40px;
+    width:45px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size:1.58rem;
+    background-color:rgb(255, 157, 0);
+    border-radius:0 5px 5px 0 ;
+   
+}
+.search-input{
+    height:40px;
+    width:100%;
+    font-size: larger;
+    font-weight: 700;
+    padding-bottom:1px;
+    align-content: center;
+}
+ 
+.nav-search:hover
+{
+
+   box-shadow: 3px 3px orange,10px 5px 5px orange;
+}
+
+/** for box3**/
+
+p{
+        font-family: inherit;
+        font-size: 1.8rem;
+        font-weight: 500;
+}
+span{
+    font-size:0.78em;
+    font-weight:400;
+}
+.nav-cart i {
+    font-size:2.9rem;
+    margin-right:10px;
+    font-weight:700;
+
+}
+.text-cart{
+    font-size:2.85rem;
+    font-weight:700;
+    margin-right:15px;
+}
+.panel{
+    display:flex;
+    height: 40px;
+    background-color:#222f3d;
+    color:white;
+        font-family: inherit;
+    align-items: center;
+ 
+    justify-content: space-around;
+
+}
+.all-text{
+    font-size:1.5rem;
+    font-weight:700;
+ 
+}
+.panel-ops p{
+    font-size:1.5rem;  
+    width:50%;
+    display: inline;
+    margin-left:10px;
+    align-items: center;
+    justify-items: start;
+  justify-content: space-around;
+    border:none;
+}
+
+.panel-deals{
+    
+    font-size:0.95rem;
+    font-weight:700;
+    margin-left:15px;
+    align-items: end;
+    justify-content:end;
+
+}
+
+/** hero section — use a single background image (multiple declarations override earlier ones) **/
+.hero-section{
+   background-image: url("pic1.jpg"), linear-gradient(180deg,#f3f3f3,#ffffffd4);
+  /* background-image: url("pic2.jpg"), linear-gradient(180deg,#f3f3f3,#ffffffd4); 
+   background-image: url("pic3.jpg"), linear-gradient(180deg,#f3f3f3,#ffffffd4);
+   */
+   height: 600px;
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display:flex; 
+     align-content:center;
+    align-items: flex-end;
+    justify-items:center;
+}
+
+.hero-msg {
+    background-color:rgb(255, 255, 255);
+    font-size:0.9rem;
+    color:black;
+    border-radius:5px;
+    height:40px;
+    width: 80%;
+    align-items:center;
+    align-content:center;
+    margin:20px;
+}
+.achor{
+    color:#007185;
+}
+
+
+/*shop section*/
+.shop-section{
+    border: 2px solid #f3f3f3b4;
+    display:flex;
+    flex-wrap: wrap;
+    /*
+    margin-top:20px;
+    margin-bottom:20px;
+    margin-left:10px;
+    margin-right:10px;
+    align-items: center;*/
+    background-color:#e2e7e6;
+    justify-content: space-evenly;
+}
+.box{
+    height: 400px;
+    width: 24%;
+    /*border: 2px solid black;*/
+    background-color: #ffffff;
+    padding: 20px 10px 15px 10px;
+    margin-bottom:15px;
+    margin-top:15px;
+     margin-left:1 rem;
+    margin-right:1 rem;
+    overflow: hidden;
+    
+    /*
+    position: relative;
+    margin: 10px;
+    margin-bottom: 10px;
+    margin-top:10px;
+    text-align: center;
+    overflow: hidden;
+    padding-top: 20px;*/
+}
+.box-img{
+    height:300px;
+    margin-top:1 rem;
+    margin-bottom:1 rem;
+
+    background-size:cover;
+    background-repeat:no-repeat;
+    padding: 20px 10px 15px 10px;
+    overflow: hidden;
+
+    /*
+    margin-left: 10px;
+    margin-right: 10px;
+    position: absolute;
+
+*/
+}
+.box-content{
+    margin-left:1rem;
+    margin-right:1rem;
+    padding: 20px 10px 15px 10px;
+    /*
+    position: absolute;
+    text-align: center;
+    justify-items:center;
+     
+    font-size:1.1rem;
+    font-weight:700;
+    */
+}
+.box-content a{
+    color:#007185;
+    display :flex; 
+ 
+    align-items: flex-end;
+    justify-items:flex-end;
+}
+/* new styling for the feature-row so it doesn't inherit hero-section properties  
+.feature-row{
+    display:flex;
+    gap: 16px;
+    padding: 24px;
+    justify-content: center;
+    background-color: #f8f8f8;
+}
+.feature-row > div{
+    background: white;
+    border-radius: 6px;
+    padding: 30px;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+*/
+
+/* footer section */
+.footer{
+    margin-top:15px;
+}
+.footer-panel1{
+    background-color :#37475a;
+    color:white;
+    height:50px;
+    width:100%;
+    display:flex;
+    align-items: center;
+    justify-content: space-around;
+    font-size:normal;
+}
+.footer-panel2{
+  background-color: #222f3d;
+  color:white;
+  height:300px;
+  display:flex;
+  justify-content: space-evenly;
+}
+ul{
+    margin-top:20px;
+}
+ul p{
+   display:block;
+   font-size:medium;
+   color:#dddddd;
+}
+h1{
+    font-weight:700px;
+    font-size:21px;
+    margin-bottom:10px;
+}
+.footer-panel3{
+    background-color: #222f3d;
+    color:white;
+    border-top: 0.5px solid white;
+    height:70px;
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+}
+.logo{
+    background-size: cover;
+    height:50px;
+    width:100px;
+}
+.footer-panel4{
+    background-color: #111417;
+    color:white;
+    height: 70px;
+     
+    /*
+    display:flex;    
+    justify-content: center;
+*/
+}
+.pages{
+   font-size: small;
+   text-align:center;
+   justify-content: center;
+   padding-top:25px;
+   display:flex;
+   align-items:center;
+    
+}
+.copy-right{
+    font-size: small;
+    padding-top:5px;
+     text-align:center;
+}
